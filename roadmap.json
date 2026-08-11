@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "compound-gpid-roadmap-v1",
+  "milestones": [
+    {
+      "id": "include-v010-of-the-ai-readiness",
+      "title": "Include v0.1.0 of the AI-Readiness Assessment",
+      "objective": "Include v0.1.0 of the AI-Readiness Assessment in this repo from the place where the pilot was done.",
+      "status": "in-progress",
+      "features": [
+        {
+          "id": "initial-focus",
+          "title": "Include v0.1.0 of the AI-Readiness Assessment",
+          "status": "in-progress",
+          "plan": null
+        }
+      ]
+    }
+  ]
+}
