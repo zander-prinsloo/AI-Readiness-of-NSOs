@@ -1,0 +1,227 @@
+{
+  "source_file": "Reference_Guide_AI_readiness_assessment_framework_Draft_v0.0.8_20260615.docx",
+  "total_chunks": 27,
+  "zones": {
+    "context": 9,
+    "dimensions": 12,
+    "appendices": 6
+  },
+  "chunks": [
+    {
+      "zone": "context",
+      "filename": "00-preamble.md",
+      "path": "context/00-preamble.md",
+      "title": "Preamble",
+      "source_start_line": 1,
+      "content_lines": 136
+    },
+    {
+      "zone": "context",
+      "filename": "01-introduction-and-purpose.md",
+      "path": "context/01-introduction-and-purpose.md",
+      "title": "Section 1: Introduction and Purpose",
+      "source_start_line": 273,
+      "content_lines": 20
+    },
+    {
+      "zone": "context",
+      "filename": "02-what-does-it-mean-for-an-nso-to-be-ai-ready.md",
+      "path": "context/02-what-does-it-mean-for-an-nso-to-be-ai-ready.md",
+      "title": "Section 2: What Does It Mean for an NSO to Be AI-Ready?",
+      "source_start_line": 312,
+      "content_lines": 7
+    },
+    {
+      "zone": "context",
+      "filename": "03-framework-for-ai-readiness-assessment.md",
+      "path": "context/03-framework-for-ai-readiness-assessment.md",
+      "title": "Section 3: Framework for AI-Readiness Assessment",
+      "source_start_line": 326,
+      "content_lines": 24
+    },
+    {
+      "zone": "context",
+      "filename": "04-implementing-the-framework-in-practice.md",
+      "path": "context/04-implementing-the-framework-in-practice.md",
+      "title": "Section 4: Implementing the Framework in Practice",
+      "source_start_line": 361,
+      "content_lines": 7
+    },
+    {
+      "zone": "context",
+      "filename": "05-calculating-ai-readiness-scores.md",
+      "path": "context/05-calculating-ai-readiness-scores.md",
+      "title": "Section 5: Calculating AI-Readiness Scores",
+      "source_start_line": 375,
+      "content_lines": 5
+    },
+    {
+      "zone": "context",
+      "filename": "06-from-assessment-to-action.md",
+      "path": "context/06-from-assessment-to-action.md",
+      "title": "Section 6: From Assessment to Action",
+      "source_start_line": 385,
+      "content_lines": 8
+    },
+    {
+      "zone": "context",
+      "filename": "07-pathway-for-early--and-mid-stage-organizations.md",
+      "path": "context/07-pathway-for-early--and-mid-stage-organizations.md",
+      "title": "Section 7: Pathway for Early- and Mid-Stage Organizations",
+      "source_start_line": 398,
+      "content_lines": 13
+    },
+    {
+      "zone": "context",
+      "filename": "08-ai-readiness-assessment-form.md",
+      "path": "context/08-ai-readiness-assessment-form.md",
+      "title": "Section 8: AI-Readiness Assessment Form",
+      "source_start_line": 421,
+      "content_lines": 21
+    },
+    {
+      "zone": "dimensions",
+      "filename": "dim-1-1-strategy-governance.md",
+      "path": "dimensions/dim-1-1-strategy-governance.md",
+      "title": "Dimension 1.1: Strategy and Governance",
+      "source_start_line": 1,
+      "content_lines": 59
+    },
+    {
+      "zone": "dimensions",
+      "filename": "dim-1-2-legal-environment.md",
+      "path": "dimensions/dim-1-2-legal-environment.md",
+      "title": "Dimension 1.2: Legal Environment",
+      "source_start_line": 100,
+      "content_lines": 73
+    },
+    {
+      "zone": "dimensions",
+      "filename": "dim-1-3-skills-capacity.md",
+      "path": "dimensions/dim-1-3-skills-capacity.md",
+      "title": "Dimension 1.3: Skills and Capacity",
+      "source_start_line": 226,
+      "content_lines": 64
+    },
+    {
+      "zone": "dimensions",
+      "filename": "dim-1-4-technical-environment.md",
+      "path": "dimensions/dim-1-4-technical-environment.md",
+      "title": "Dimension 1.4: Technical Environment",
+      "source_start_line": 329,
+      "content_lines": 129
+    },
+    {
+      "zone": "dimensions",
+      "filename": "dim-1-5-funding-resources.md",
+      "path": "dimensions/dim-1-5-funding-resources.md",
+      "title": "Dimension 1.5: Funding and Resources",
+      "source_start_line": 541,
+      "content_lines": 60
+    },
+    {
+      "zone": "dimensions",
+      "filename": "dim-1-6-partnerships.md",
+      "path": "dimensions/dim-1-6-partnerships.md",
+      "title": "Dimension 1.6: Partnerships",
+      "source_start_line": 641,
+      "content_lines": 51
+    },
+    {
+      "zone": "dimensions",
+      "filename": "dim-2-1-metadata-standards.md",
+      "path": "dimensions/dim-2-1-metadata-standards.md",
+      "title": "Dimension 2.1: Metadata Standards and Classifications",
+      "source_start_line": 723,
+      "content_lines": 67
+    },
+    {
+      "zone": "dimensions",
+      "filename": "dim-2-2-quality-control.md",
+      "path": "dimensions/dim-2-2-quality-control.md",
+      "title": "Dimension 2.2: Quality Control Procedures",
+      "source_start_line": 830,
+      "content_lines": 78
+    },
+    {
+      "zone": "dimensions",
+      "filename": "dim-2-3-searchable-data-catalog.md",
+      "path": "dimensions/dim-2-3-searchable-data-catalog.md",
+      "title": "Dimension 2.3: Searchable Data Catalog",
+      "source_start_line": 955,
+      "content_lines": 83
+    },
+    {
+      "zone": "dimensions",
+      "filename": "dim-2-4-api-access.md",
+      "path": "dimensions/dim-2-4-api-access.md",
+      "title": "Dimension 2.4: API Access",
+      "source_start_line": 1088,
+      "content_lines": 66
+    },
+    {
+      "zone": "dimensions",
+      "filename": "dim-2-5-agentic-ai-access.md",
+      "path": "dimensions/dim-2-5-agentic-ai-access.md",
+      "title": "Dimension 2.5: Agentic AI Access and Generative AI for Dissemination",
+      "source_start_line": 1190,
+      "content_lines": 80
+    },
+    {
+      "zone": "dimensions",
+      "filename": "dim-2-6-data-licensing.md",
+      "path": "dimensions/dim-2-6-data-licensing.md",
+      "title": "Dimension 2.6: Data Licensing",
+      "source_start_line": 1311,
+      "content_lines": 36
+    },
+    {
+      "zone": "appendices",
+      "filename": "annex-01-annex-1-references-and-links.md",
+      "path": "appendices/annex-01-annex-1-references-and-links.md",
+      "title": "Annex 1. References and Links",
+      "source_start_line": 1,
+      "content_lines": 11
+    },
+    {
+      "zone": "appendices",
+      "filename": "annex-02-annex-2-calculation-of-readiness-scores.md",
+      "path": "appendices/annex-02-annex-2-calculation-of-readiness-scores.md",
+      "title": "Annex 2. Calculation of Readiness Scores",
+      "source_start_line": 17,
+      "content_lines": 19
+    },
+    {
+      "zone": "appendices",
+      "filename": "annex-03-annex-3-mapping-questions-to-recommendations.md",
+      "path": "appendices/annex-03-annex-3-mapping-questions-to-recommendations.md",
+      "title": "Annex 3. Mapping Questions to Recommendations",
+      "source_start_line": 55,
+      "content_lines": 66
+    },
+    {
+      "zone": "appendices",
+      "filename": "annex-04-annex-4-mapping-to-readiness-or-maturity.md",
+      "path": "appendices/annex-04-annex-4-mapping-to-readiness-or-maturity.md",
+      "title": "Annex 4. Mapping to Readiness or Maturity",
+      "source_start_line": 124,
+      "content_lines": 75
+    },
+    {
+      "zone": "appendices",
+      "filename": "annex-05-annex-5-glossary-of-technical-terms-and-concepts.md",
+      "path": "appendices/annex-05-annex-5-glossary-of-technical-terms-and-concepts.md",
+      "title": "Annex 5. Glossary of Technical Terms and Concepts",
+      "source_start_line": 202,
+      "content_lines": 52
+    },
+    {
+      "zone": "appendices",
+      "filename": "annex-06-annex-6-suggested-actions.md",
+      "path": "appendices/annex-06-annex-6-suggested-actions.md",
+      "title": "Annex 6. Suggested Actions",
+      "source_start_line": 264,
+      "content_lines": 378
+    }
+  ]
+}

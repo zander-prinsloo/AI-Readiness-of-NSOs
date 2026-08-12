@@ -1,0 +1,16 @@
+version: v0.1.0
+status: draft
+created: 2026-08-11
+source_format: markdown
+manifest: source/reference-guide-manifest.json
+source_counts:
+  markdown_chunks: 27
+  context: 9
+  dimensions: 12
+  appendices: 6
+  manifest_entries: 27
+build_inputs:
+  - source/**/*.md
+  - source/reference-guide-manifest.json
+archive_only:
+  - archive/**/*.docx
