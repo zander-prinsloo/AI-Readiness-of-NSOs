@@ -1,0 +1,11 @@
+# Local and generated build intermediates
+build-output/
+*.assembled.md
+*.assembly.json
+*.checksums
+versions/*/output/*.docx
+versions/*/output/*.pdf
+versions/*/output/*.json
+versions/*/output/*.checksums.txt
+__pycache__/
+*.py[cod]

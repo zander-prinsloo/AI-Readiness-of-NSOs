@@ -1,0 +1,8 @@
+quarto: 1.9.37
+pandoc: 3.8.3
+pdf_engine: TinyTeX 2026
+tinytex_year: 2026
+tinytex_tlmgr_revision: 79639
+platform: macOS
+release_platform: ubuntu-24.04
+recorded: 2026-08-11
