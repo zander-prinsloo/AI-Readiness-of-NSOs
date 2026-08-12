@@ -10,8 +10,8 @@
         {
           "id": "initial-focus",
           "title": "Include v0.1.0 of the AI-Readiness Assessment",
-          "status": "in-progress",
-          "plan": null
+          "status": "active",
+          "plan": ".cg-docs/plans/2026-08-11-assessment-framework-v0.1.0.md"
         }
       ]
     }
