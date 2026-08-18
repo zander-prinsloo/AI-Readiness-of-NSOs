@@ -18,11 +18,26 @@ the [in-depth country assessment](../assessment/README.md).
 
 ## Design Status
 
-Question selection is currently in the research-scoping phase. The first draft
-of the candidate set is available in the
-[question matrix](../.cg-docs/research/scoping/global-nso-ai-readiness-survey-question-matrix.md).
-The working record, including unresolved design and normative choices, is
-maintained in [.cg-docs/research/scoping/](../.cg-docs/research/scoping/).
+The pre-test package is complete as a draft. Human cognitive testing is deferred
+until after package review. The working scoping record and normative decisions
+remain in [.cg-docs/research/scoping/](../.cg-docs/research/scoping/).
+
+## Package Map
+
+- [Draft instrument](instrument/global-nso-ai-readiness-survey-draft.md)
+- [Response-code contract](instrument/response-codes.yaml)
+- [Executable response contract](instrument/response-codes.json)
+- [Scoring specification](scoring/scoring-specification.md)
+- [Scoring implementation](scoring/score_survey.py)
+- [Scoring tests](scoring/tests/test_score_survey.py)
+- [AI-readiness/SPI crosswalk](crosswalk/ai-readiness-spi-crosswalk.md)
+- [Cognitive-testing protocol](testing/cognitive-test-protocol.md)
+- [Measurement sensitivity](../.cg-docs/research/measurement/weighting-sensitivity.yaml)
+- [Vintage manifest](../.cg-docs/research/vintages/global-nso-ai-readiness-survey-vintage-manifest.yaml)
+
+The current scoring implementation is provisional and excludes G1/G2 from the
+readiness score. Q12 fielding and sparse-score publication thresholds remain
+open for post-package cognitive testing.
 
 ## Planned Contents
 
@@ -32,5 +47,5 @@ maintained in [.cg-docs/research/scoping/](../.cg-docs/research/scoping/).
 - administration, translation, and accessibility guidance
 - versioned outputs and documentation of comparability changes
 
-No question set or scoring rule has been approved yet; the matrix is a working
-candidate for discussion and burden testing.
+The question matrix remains the working design record; the instrument and
+scoring files are draft artifacts, not field-valid results.
