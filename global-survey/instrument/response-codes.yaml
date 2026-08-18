@@ -25,12 +25,19 @@ gateway:
   G2:
     scored: false
     profile: "adoption_and_governance"
-    options:
-      G2-0: "No known staff use and no enterprise-provided AI tools"
-      G2-1: "Personal or otherwise unapproved tools, no enterprise tools"
-      G2-2: "Enterprise tools available or used, limited coverage or governance"
-      G2-3: "Both enterprise and personal or otherwise unapproved tools"
-      G2-U: "Unknown"
+    parts:
+      use_pattern:
+        G2-use-0: "No known staff use"
+        G2-use-1: "Personal or otherwise unapproved tools only"
+        G2-use-2: "Enterprise-provided tools only"
+        G2-use-3: "Both enterprise and personal or otherwise unapproved tools"
+        G2-use-U: "Unknown"
+      governance:
+        G2-governance-0: "No known guidance or governance"
+        G2-governance-1: "Informal or limited guidance"
+        G2-governance-2: "Formal guidance communicated to relevant staff"
+        G2-governance-3: "Managed and monitored under formal controls"
+        G2-governance-U: "Unknown"
 items:
   Q1: {dimension: "1.1", applicability: "foundational", score: true}
   Q2: {dimension: "1.2", applicability: "foundational", score: true}
@@ -43,4 +50,4 @@ items:
   Q9: {dimension: "2.2", applicability: "product_dependent", score: true}
   Q10: {dimension: "2.3", applicability: "product_dependent", score: true}
   Q11: {dimension: "2.4", applicability: "product_dependent", score: true}
-  Q12: {dimension: "2.5", applicability: "ai_activity_dependent", score: true}
+  Q12: {dimension: "2.5", applicability: "ai_activity_dependent", not_applicable_if: "G1-0", score: true}

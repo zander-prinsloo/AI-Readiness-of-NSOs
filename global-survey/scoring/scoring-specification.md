@@ -53,10 +53,11 @@ coverage caveat.
 
 ## Adoption Profile
 
-G1 reports organizational AI activity. G2 reports the combination of personal or
-unapproved and enterprise-provided staff-tool use. These fields are displayed
-alongside readiness results to distinguish adoption from readiness and to flag
-potential governance risk. Neither field changes the Q1-Q12 score.
+G1 reports organizational AI activity. G2 reports two fields: the combination of
+personal or unapproved and enterprise-provided staff-tool use, and the level of
+governance applied to that use. These fields are displayed alongside readiness
+results to distinguish adoption from readiness and to flag potential governance
+risk. Neither field changes the Q1-Q12 score.
 
 ## Sensitivity Requirements
 

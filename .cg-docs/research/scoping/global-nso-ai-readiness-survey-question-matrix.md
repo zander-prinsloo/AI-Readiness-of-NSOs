@@ -61,8 +61,9 @@ productivity.
 - Both enterprise-provided tools and personal or otherwise unapproved tools are
   used
 
-G2 is the sole staff-use signal. It is reported as an adoption and governance
-profile rather than scored as a separate readiness question.
+G2 is the sole staff-use signal. It has two unscored parts: a use-pattern part
+and a governance-of-use part. Together they form an adoption and governance
+profile rather than a separate readiness question.
 
 ## Scored Candidates
 
@@ -79,7 +80,7 @@ profile rather than scored as a separate readiness question.
 | Q9 | 2.2 Quality Control Procedures | **For the selected key public data product, how are quality, provenance, revisions, and known limitations documented and communicated?** Levels range from no systematic documentation, through narrative or partial documentation, to systematic documentation, to structured and machine-readable information linked to the product. | Product-dependent; respondent names a suitable product | Data Products; Data Infrastructure: Standards and Methods | 60-75 seconds |
 | Q10 | 2.3 Searchable Data Catalog | **How can users discover the selected key public data product?** Levels range from no central inventory, through static webpages or basic search, to a maintained catalogue with structured search, to a comprehensive machine-accessible catalogue. | Product-dependent; respondent names a suitable product | Data Services: Richness and Openness of Online Access | 45-60 seconds |
 | Q11 | 2.4 API Access | **How can users access the selected key public data product programmatically?** Levels range from no API, through a pilot or limited API, to an API covering the product, to a documented and reliable API providing data and relevant metadata. | Product-dependent; respondent names a suitable product | Data Services: Availability and Use of Data Services; Online Access | 45-60 seconds |
-| Q12 | 2.5 Agentic AI Access and GenAI Dissemination | **To what extent is the NSO using or preparing for AI-mediated dissemination or access by AI agents, with appropriate safeguards?** `Not applicable` if there is no current or planned activity; otherwise levels range from early exploration, through pilot activity, to governed production use with monitoring and human oversight. | Activity-dependent; `Not applicable` if no current or planned relevant activity | Data Services: Advisory and Analytical Services; Availability and Use of Data Services; secondary Data Use | 45-60 seconds |
+| Q12 | 2.5 Agentic AI Access and GenAI Dissemination | **To what extent is the NSO using or preparing for AI-mediated dissemination or access by AI agents, with appropriate safeguards?** For an active or planned activity, levels range from no capability or safeguards, through early exploration and pilot activity, to governed production use with monitoring and human oversight. | Activity-dependent; `Not applicable` only if no current or planned relevant activity | Data Services: Advisory and Analytical Services; Availability and Use of Data Services; secondary Data Use | 45-60 seconds |
 
 ## Provisional Scoring Notes
 

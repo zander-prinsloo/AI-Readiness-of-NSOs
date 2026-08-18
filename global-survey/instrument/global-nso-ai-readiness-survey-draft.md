@@ -41,19 +41,27 @@ G1 is not scored. It is used to interpret and route the scored questions.
 
 Which best describes staff use of AI tools in the NSO, whether tools are
 officially provided or not? Consider both use for statistical work and general
-productivity.
+productivity. Answer both parts.
 
-- No known staff use and no enterprise-provided AI tools
-- Staff use personal or otherwise unapproved tools, but no enterprise tools are
-  provided
-- Enterprise-provided tools are available or used, but coverage or governance
-  is limited
-- Both enterprise-provided tools and personal or otherwise unapproved tools are
-  used
+**Part A: Use pattern**
+
+- No known staff use
+- Personal or otherwise unapproved tools are used, but no enterprise-provided
+  tools are used
+- Enterprise-provided tools are used, but personal or otherwise unapproved use
+  is not known
+- Both enterprise-provided and personal or otherwise unapproved tools are used
+
+**Part B: Governance of use**
+
+- No known guidance or governance
+- Informal or limited guidance exists
+- Formal guidance has been communicated to relevant staff
+- Use is managed and monitored under formal controls
 - Unknown
 
-G2 is not scored. Report it as an adoption and governance profile alongside the
-readiness profile.
+G2 is not scored. Report both parts as an adoption and governance profile
+alongside the readiness profile.
 
 ## Scored Questions
 
@@ -200,7 +208,8 @@ How can users access the selected product programmatically?
 To what extent is the NSO using or preparing for AI-mediated dissemination or
 access by AI agents, with appropriate safeguards?
 
-- Not in place: No current or planned activity is in place.
+- Not in place: A current or planned relevant activity exists, but no
+  AI-mediated access or dissemination capability or safeguards are in place.
 - Early or partial: Awareness, discussion, or early exploration is underway.
 - Established: An AI-mediated dissemination or agent-access pilot is underway.
 - Advanced or systematic: Governed production use includes monitoring and

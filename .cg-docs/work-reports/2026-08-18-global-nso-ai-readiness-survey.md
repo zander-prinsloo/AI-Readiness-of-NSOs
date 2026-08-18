@@ -43,8 +43,8 @@ recorded.
   Markdown/YAML artifacts.
 - `git diff --check`: passed for the committed artifact slices.
 - PyYAML was unavailable in the environment, so response-code YAML parsing was
-  not executed; the YAML remains pending parser validation in CI or a configured
-  environment.
+  not executed initially; final response-code YAML parsing was subsequently
+  validated with Ruby's standard YAML library.
 
 ## Phase 4 Validation Checkpoint
 
@@ -56,6 +56,15 @@ Phase 4's provisional scorer was revalidated on 2026-08-18:
 Phase 4 was validated provisionally. Final scoring and fielding remain
 contingent on the later respondent exercise and the unresolved Q12 fielding and
 sparse-score publication decisions.
+
+## Final Contract QA
+
+- G2 now has separate unscored use-pattern and governance-of-use fields.
+- Q12 has one `Not applicable` state for no current or planned activity; its
+  `Not in place` level is reserved for an active or planned activity without
+  capability or safeguards.
+- Scorer tests: 4 passed.
+- Response-code YAML: valid under Ruby YAML parsing.
 
 ## Validation
 
