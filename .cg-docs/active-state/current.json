@@ -1,24 +1,28 @@
 {
   "schemaVersion": "compound-gpid-active-state-v1",
-  "updatedAt": "2026-08-12T02:28:06Z",
-  "workflow": "/cg-work",
+  "updatedAt": "2026-08-18T00:00:00Z",
+  "workflow": "/cr-work",
   "status": "active",
-  "branch": "feat/assessment-framework-v0.1.0",
-  "plan": ".cg-docs/plans/2026-08-11-assessment-framework-v0.1.0.md",
-  "executionReport": ".cg-docs/work-reports/2026-08-11-assessment-framework-v0.1.0.md",
-  "currentPhase": 4,
+  "branch": "research/global-nso-ai-readiness-survey",
+  "plan": ".cg-docs/plans/2026-08-18-global-nso-ai-readiness-survey.md",
+  "executionReport": ".cg-docs/work-reports/2026-08-18-global-nso-ai-readiness-survey.md",
+  "currentPhase": 1,
   "evidenceStatus": [
-    {"id": "V1", "status": "passed", "artifact": "framework/versions/v0.1.0/source/"},
-    {"id": "V2", "status": "passed", "artifact": "framework/versions/v0.1.0/archive/PROVENANCE.md"},
-    {"id": "V3", "status": "passed", "artifact": "framework/build/tests/test_validate_reference_guide.py"},
-    {"id": "V4", "status": "passed", "artifact": "framework/build-output/v0.1.0/first.assembly.json"},
-    {"id": "V5", "status": "passed", "artifact": "framework/versions/v0.1.0/output/reference-guide-v0.1.0.outputs.json"}
+    {"id": "V1", "status": "in_progress", "artifact": ".cg-docs/research/evidence/provenance-ledger.yaml"},
+    {"id": "V2", "status": "in_progress", "artifact": ".cg-docs/research/evidence/claim-evidence-matrix.yaml"},
+    {"id": "V3", "status": "pending", "artifact": "global-survey/crosswalk/ai-readiness-spi-crosswalk.md"},
+    {"id": "V4", "status": "pending", "artifact": "global-survey/testing/cognitive-test-protocol.md"},
+    {"id": "V5", "status": "pending", "artifact": "global-survey/scoring/tests/test_score_survey.py"}
   ],
-  "unresolvedDecisions": [],
+  "unresolvedDecisions": [
+    {"id": "Q12-fielding", "summary": "Confirm final fielding treatment of the frontier-access item after cognitive testing", "blocking": true},
+    {"id": "sparse-score-publication", "summary": "Set minimum response coverage and public score suppression/caveat rules", "blocking": true}
+  ],
   "artifactRefs": [
-    {"kind": "plan", "path": ".cg-docs/plans/2026-08-11-assessment-framework-v0.1.0.md", "status": "active"},
-    {"kind": "execution-report", "path": ".cg-docs/work-reports/2026-08-11-assessment-framework-v0.1.0.md", "status": "active"},
+    {"kind": "plan", "path": ".cg-docs/plans/2026-08-18-global-nso-ai-readiness-survey.md", "status": "active"},
+    {"kind": "execution-report", "path": ".cg-docs/work-reports/2026-08-18-global-nso-ai-readiness-survey.md", "status": "active"},
+    {"kind": "matrix", "path": ".cg-docs/research/scoping/global-nso-ai-readiness-survey-question-matrix.md", "status": "draft"},
     {"kind": "roadmap", "path": "roadmap.json", "status": "active"}
   ],
-  "nextCommand": "Push framework-v0.1.0 tag; verify CI and GitHub Release assets"
+  "nextCommand": "/cr-work phase1"
 }
