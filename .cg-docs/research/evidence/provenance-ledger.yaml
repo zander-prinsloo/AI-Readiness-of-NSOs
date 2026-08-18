@@ -1,0 +1,130 @@
+sources:
+  - id: AR-CTX-03
+    title: "Framework for AI-Readiness Assessment"
+    origin: repo-local
+    original_path: "framework/versions/v0.1.0/source/context/03-framework-for-ai-readiness-assessment.md"
+    sha256: "196ca3dfcf84e965e548da5e760caf403a3bd420baba8d8db7fc99dfdd4ab2bd"
+    external_flag: false
+    ingested_on: 2026-08-18
+  - id: AR-CTX-05
+    title: "Calculating AI-Readiness Scores"
+    origin: repo-local
+    original_path: "framework/versions/v0.1.0/source/context/05-calculating-ai-readiness-scores.md"
+    sha256: "4dffe65192e5551469a95c8bdb33b32f34caa99c15d4892720dff8759746d16b"
+    external_flag: false
+    ingested_on: 2026-08-18
+  - id: AR-CTX-08
+    title: "AI-Readiness Assessment Form"
+    origin: repo-local
+    original_path: "framework/versions/v0.1.0/source/context/08-ai-readiness-assessment-form.md"
+    sha256: "0c0016a003ec9cf6c02dd4d5958f10f2f76f98b04fd88278960a7b10448b81bf"
+    external_flag: false
+    ingested_on: 2026-08-18
+  - id: AR-DIM-1-1
+    title: "Dimension 1.1: Strategy and Governance"
+    origin: repo-local
+    original_path: "framework/versions/v0.1.0/source/dimensions/dim-1-1-strategy-governance.md"
+    sha256: "be5a5eebdb8ac536fa437eb4209923e2578ccafc3665c32f4ab17c3703e507fc"
+    external_flag: false
+    ingested_on: 2026-08-18
+  - id: AR-DIM-1-2
+    title: "Dimension 1.2: Legal Environment"
+    origin: repo-local
+    original_path: "framework/versions/v0.1.0/source/dimensions/dim-1-2-legal-environment.md"
+    sha256: "723bafc793c175ac1a41d25645b45d1c056ee9ba694db51f6b3c709eb9fa1b43"
+    external_flag: false
+    ingested_on: 2026-08-18
+  - id: AR-DIM-1-3
+    title: "Dimension 1.3: Skills and Capacity"
+    origin: repo-local
+    original_path: "framework/versions/v0.1.0/source/dimensions/dim-1-3-skills-capacity.md"
+    sha256: "3bbb0da272968b704b4a31430da7c20289f44ef6d62da4ed0515781176e6332d"
+    external_flag: false
+    ingested_on: 2026-08-18
+  - id: AR-DIM-1-4
+    title: "Dimension 1.4: Technical Environment"
+    origin: repo-local
+    original_path: "framework/versions/v0.1.0/source/dimensions/dim-1-4-technical-environment.md"
+    sha256: "2d1b6b7d69bb67240874af07b521188446e903782a259bbb8701cf834272bd66"
+    external_flag: false
+    ingested_on: 2026-08-18
+  - id: AR-DIM-1-5
+    title: "Dimension 1.5: Funding and Resources"
+    origin: repo-local
+    original_path: "framework/versions/v0.1.0/source/dimensions/dim-1-5-funding-resources.md"
+    sha256: "bd0d508c74d1b791dc48506013a3bc78a9106713f0b2f72d5016fb1d30e4a892"
+    external_flag: false
+    ingested_on: 2026-08-18
+  - id: AR-DIM-1-6
+    title: "Dimension 1.6: Partnerships"
+    origin: repo-local
+    original_path: "framework/versions/v0.1.0/source/dimensions/dim-1-6-partnerships.md"
+    sha256: "55351a585a3604ba527e0aaccd598fae8819688c30ba65faaab86d7bd5c773f3"
+    external_flag: false
+    ingested_on: 2026-08-18
+  - id: AR-DIM-2-1
+    title: "Dimension 2.1: Metadata Standards and Classifications"
+    origin: repo-local
+    original_path: "framework/versions/v0.1.0/source/dimensions/dim-2-1-metadata-standards.md"
+    sha256: "525dc166810fbfd06c4afcbbcd4e1f0b2f0466cd902721898730ef206c99ac9e"
+    external_flag: false
+    ingested_on: 2026-08-18
+  - id: AR-DIM-2-2
+    title: "Dimension 2.2: Quality Control Procedures"
+    origin: repo-local
+    original_path: "framework/versions/v0.1.0/source/dimensions/dim-2-2-quality-control.md"
+    sha256: "d49927d975089cd3d60780f024a3f0961048e1a214daa5eece22e8592f1d47d5"
+    external_flag: false
+    ingested_on: 2026-08-18
+  - id: AR-DIM-2-3
+    title: "Dimension 2.3: Searchable Data Catalog"
+    origin: repo-local
+    original_path: "framework/versions/v0.1.0/source/dimensions/dim-2-3-searchable-data-catalog.md"
+    sha256: "b5aadf2f92c8620f7f93cea0d764eeedd1df791e385c3e6333c0c909f46d97c5"
+    external_flag: false
+    ingested_on: 2026-08-18
+  - id: AR-DIM-2-4
+    title: "Dimension 2.4: API Access"
+    origin: repo-local
+    original_path: "framework/versions/v0.1.0/source/dimensions/dim-2-4-api-access.md"
+    sha256: "82a5d71bb2d66a847d25c91110f71fdae1d4c5d5c3538360b90a5f0f9ae86d1b"
+    external_flag: false
+    ingested_on: 2026-08-18
+  - id: AR-DIM-2-5
+    title: "Dimension 2.5: Agentic AI Access and Generative AI for Dissemination"
+    origin: repo-local
+    original_path: "framework/versions/v0.1.0/source/dimensions/dim-2-5-agentic-ai-access.md"
+    sha256: "2eccc269452dc5e8549eeda4575cdfa84c75d3048598a3b0342ffb6f3160613c"
+    external_flag: false
+    ingested_on: 2026-08-18
+  - id: AR-DIM-2-6
+    title: "Dimension 2.6: Data Licensing"
+    origin: repo-local
+    original_path: "framework/versions/v0.1.0/source/dimensions/dim-2-6-data-licensing.md"
+    sha256: "6886ae7e369e53c4caefecfa923e296610dc713afe59bda92d48ee4bdf371d3b"
+    external_flag: false
+    ingested_on: 2026-08-18
+  - id: SPI-OVERVIEW
+    title: "World Bank Statistical Performance Indicators overview"
+    origin: external-opt-in
+    original_path: "https://www.worldbank.org/en/programs/statistical-performance-indicators"
+    sha256: null
+    external_flag: true
+    hash_note: "Web retrieval hash was not captured; claims remain tied to the cited page and locator."
+    ingested_on: 2026-08-18
+  - id: SPI-FRAMEWORK
+    title: "World Bank Statistical Performance Indicators framework"
+    origin: external-opt-in
+    original_path: "https://www.worldbank.org/en/programs/statistical-performance-indicators/Framework"
+    sha256: null
+    external_flag: true
+    hash_note: "Web retrieval hash was not captured; claims remain tied to the cited page and locator."
+    ingested_on: 2026-08-18
+  - id: SPI-ABOUT
+    title: "World Bank Statistical Performance Indicators background and methodology"
+    origin: external-opt-in
+    original_path: "https://www.worldbank.org/en/programs/statistical-performance-indicators/about-spi"
+    sha256: null
+    external_flag: true
+    hash_note: "Web retrieval hash was not captured; claims remain tied to the cited page and locator."
+    ingested_on: 2026-08-18

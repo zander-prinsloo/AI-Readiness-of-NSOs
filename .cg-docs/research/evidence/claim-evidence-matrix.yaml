@@ -1,0 +1,83 @@
+claims:
+  - id: C001
+    statement: "The AI-readiness framework has two pillars: institutional readiness for AI adoption and readiness of data products and services for AI."
+    type: methodological
+    status: verified
+    evidence:
+      - source_id: AR-CTX-03
+        locator: "Section 3, opening paragraphs"
+        quote: "The assessment framework is organized around two pillars"
+        supports: true
+    verified_on: 2026-08-18
+  - id: C002
+    statement: "The source AI-readiness framework contains twelve dimensions, six under each pillar."
+    type: methodological
+    status: verified
+    evidence:
+      - source_id: AR-CTX-03
+        locator: "Sections 3.1 and 3.2"
+        quote: "Pillar I covers six dimensions"
+        supports: true
+    verified_on: 2026-08-18
+  - id: C003
+    statement: "The source assessment maps A, B, C, and D to 0, 1, 2, and 3 and excludes Not applicable responses from calculations."
+    type: methodological
+    status: verified
+    evidence:
+      - source_id: AR-CTX-05
+        locator: "Section 5, first two paragraphs"
+        quote: "Answers A, B, C, and D receive raw scores of 0, 1, 2, and 3"
+        supports: true
+    verified_on: 2026-08-18
+  - id: C004
+    statement: "The source gateway distinguishes no current or planned activity, early planning, active development or piloting, and production use."
+    type: methodological
+    status: verified
+    evidence:
+      - source_id: AR-CTX-08
+        locator: "Question 1.0.0 - Gateway question"
+        quote: "Does the organization currently have any approved or resourced activities, ongoing or planned"
+        supports: true
+    verified_on: 2026-08-18
+  - id: C005
+    statement: "The SPI measures national statistical systems through five pillars: Data Use, Data Services, Data Products, Data Sources, and Data Infrastructure."
+    type: methodological
+    status: verified
+    evidence:
+      - source_id: SPI-OVERVIEW
+        locator: "SPI overview page, framework description"
+        quote: "The SPI framework assesses the maturity and performance of national statistical systems in five key areas, called pillars."
+        supports: true
+      - source_id: SPI-FRAMEWORK
+        locator: "Framework page, PILLARS list"
+        quote: "Data Use; Data Services; Data Products; Data Sources; Data Infrastructure"
+        supports: true
+    verified_on: 2026-08-18
+  - id: C006
+    statement: "The SPI framework has 22 dimensions and 51 indicators, while some conceptual dimensions do not yet have measurable indicators."
+    type: methodological
+    status: verified
+    evidence:
+      - source_id: SPI-FRAMEWORK
+        locator: "Framework page, opening description"
+        quote: "a framework of 5 pillars and 22 dimensions"
+        supports: true
+      - source_id: SPI-ABOUT
+        locator: "Question 4, SPI and Statistical Capacity Index"
+        quote: "The SPI framework uses 51 indicators"
+        supports: true
+    verified_on: 2026-08-18
+  - id: C007
+    statement: "The global survey must keep its NSO-level results analytically separate from SPI's national-statistical-system measurement object."
+    type: normative
+    status: verified
+    evidence:
+      - source_id: AR-CTX-03
+        locator: "Section 3, pillar definitions"
+        quote: "the readiness of the organization"
+        supports: true
+      - source_id: SPI-OVERVIEW
+        locator: "SPI overview page, framework description"
+        quote: "national statistical systems"
+        supports: true
+    verified_on: 2026-08-18
