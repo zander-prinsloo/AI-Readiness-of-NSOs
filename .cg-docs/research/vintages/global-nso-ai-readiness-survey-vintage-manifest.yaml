@@ -1,0 +1,15 @@
+study: "global-nso-ai-readiness-survey"
+vintage: "draft-2026-08-18"
+status: "draft-no-fielded-data"
+coverage_changes:
+  added_units: []
+  removed_units: []
+  notes: "No survey respondents or country comparisons exist in this draft."
+harmonization:
+  definition_changes: []
+  imputation_changes: []
+  applicability_rules: "G1/G2 routing; Q6 and Q12 activity dependence; Q8-Q11 product reference."
+method_changes: []
+change_attribution:
+  real_change_claim_supported: false
+  notes: "Future waves must preserve response labels, product-reference rules, score denominator, and question identifiers or document changes before comparison."
