@@ -1,0 +1,46 @@
+version: "0.1.0-draft"
+created: 2026-08-18
+ordered_scale:
+  0: "Not in place"
+  1: "Early or partial"
+  2: "Established"
+  3: "Advanced or systematic"
+special_responses:
+  unknown:
+    code: "U"
+    scored: false
+    denominator: false
+  not_applicable:
+    code: "NA"
+    scored: false
+    denominator: false
+gateway:
+  G1:
+    scored: false
+    options:
+      G1-0: "No current or planned activity"
+      G1-1: "Planning or early exploration"
+      G1-2: "Active development or piloting"
+      G1-3: "Production use"
+  G2:
+    scored: false
+    profile: "adoption_and_governance"
+    options:
+      G2-0: "No known staff use and no enterprise-provided AI tools"
+      G2-1: "Personal or otherwise unapproved tools, no enterprise tools"
+      G2-2: "Enterprise tools available or used, limited coverage or governance"
+      G2-3: "Both enterprise and personal or otherwise unapproved tools"
+      G2-U: "Unknown"
+items:
+  Q1: {dimension: "1.1", applicability: "foundational", score: true}
+  Q2: {dimension: "1.2", applicability: "foundational", score: true}
+  Q3: {dimension: "1.3", construct: "literacy_training", applicability: "foundational", score: true}
+  Q4: {dimension: "1.3", construct: "specialized_expertise", applicability: "foundational", score: true}
+  Q5: {dimension: "1.4", applicability: "foundational", score: true}
+  Q6: {dimension: "1.5", applicability: "ai_activity_dependent", score: true}
+  Q7: {dimension: "1.6", applicability: "foundational", score: true}
+  Q8: {dimension: "2.1", applicability: "product_dependent", score: true}
+  Q9: {dimension: "2.2", applicability: "product_dependent", score: true}
+  Q10: {dimension: "2.3", applicability: "product_dependent", score: true}
+  Q11: {dimension: "2.4", applicability: "product_dependent", score: true}
+  Q12: {dimension: "2.5", applicability: "ai_activity_dependent", score: true}
