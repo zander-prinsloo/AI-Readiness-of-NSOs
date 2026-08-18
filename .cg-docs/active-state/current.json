@@ -2,7 +2,7 @@
   "schemaVersion": "compound-gpid-active-state-v1",
   "updatedAt": "2026-08-18T00:00:00Z",
   "workflow": "/cr-work",
-  "status": "handoff",
+  "status": "blocked",
   "branch": "research/global-nso-ai-readiness-survey",
   "plan": ".cg-docs/plans/2026-08-18-global-nso-ai-readiness-survey.md",
   "executionReport": ".cg-docs/work-reports/2026-08-18-global-nso-ai-readiness-survey.md",

@@ -45,6 +45,17 @@ burden measurements, and the remaining normative decisions are recorded.
   not executed; the YAML remains pending parser validation in CI or a configured
   environment.
 
+## Phase 4 Validation Checkpoint
+
+Phase 4's provisional scorer was revalidated on 2026-08-18:
+
+- `PYTHONPATH=global-survey/scoring python3 -m pytest -q global-survey/scoring/tests/test_score_survey.py`: 4 passed.
+- Python diagnostics: no errors.
+
+Phase 4 is not marked complete because the sequential workflow gate requires
+Phase 3 cognitive testing first. Final scoring remains contingent on respondent
+feedback and the unresolved Q12 fielding and sparse-score publication decisions.
+
 ## Validation
 
 Validation commands and outcomes are recorded after artifact creation. No
