@@ -3,6 +3,7 @@ language: "both"
 r-syntax: "data.table-collapse"
 project-type: "other"
 review-depth: "standard"
+suites: [cg, cr]
 created: "2026-08-11"
 cg-schema-version: ""
 model-advisory:
