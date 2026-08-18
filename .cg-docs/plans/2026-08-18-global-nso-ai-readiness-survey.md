@@ -1,7 +1,7 @@
 ---
 date: 2026-08-18
 title: "Develop Global NSO AI-Readiness Survey"
-status: active
+status: completed
 scope: "Standard"
 task-type: "Measurement/Classification"
 brainstorm: "../brainstorms/2026-08-18-global-nso-ai-readiness-survey.md"
@@ -9,8 +9,9 @@ language: "Python"
 estimated-effort: "medium"
 branch: "research/global-nso-ai-readiness-survey"
 phases: 5
-completed-phases: [1, 2]
-current-phase: 3
+completed-date: 2026-08-18
+completed-phases: [1, 2, 3, 4, 5]
+current-phase: 5
 tags: [research, measurement, survey, ai-readiness, spi, cross-country-comparability]
 ---
 <!-- Created: 2026-08-18 -->
@@ -125,18 +126,19 @@ Excluded from this plan:
   no candidate silently changes the measurement object from the NSO to the
   wider national statistical system.
 
-### Phase 3: Design and run cognitive testing
+### Phase 3: Prepare cognitive testing
 
 #### 3. Create the cognitive-testing protocol
 
 - **Files:** `global-survey/testing/cognitive-test-protocol.md`, `global-survey/testing/respondent-feedback-template.md`, `global-survey/testing/burden-log.csv`
 - **Details:** Define purposive testing with moderately informed respondents
-  from varied NSO contexts and roles. Record completion time, item-level time,
-  comprehension, interpretation problems, uncertainty, skipped items,
-  product-selection difficulty, and whether respondents distinguish G1 from G2.
-  Use think-aloud or retrospective probing where feasible. Do not treat a small
-  cognitive sample as representative prevalence evidence; use it to identify
-  wording, routing, and burden failures.
+  from varied NSO contexts and roles. Define how to record completion time,
+  item-level time, comprehension, interpretation problems, uncertainty, skipped
+  items, product-selection difficulty, and whether respondents distinguish G1
+  from G2. Use think-aloud or retrospective probing where feasible. Do not
+  treat a small cognitive sample as representative prevalence evidence; use it
+  to identify wording, routing, and burden failures after the full five-phase
+  package is complete.
 - **Test Scenarios:** Respondent interprets “formal strategy,” “AI-specific
   guidance,” “structured training,” “specialized in-house expertise,” and
   “secure end-to-end capacity” consistently; product-dependent questions remain
@@ -144,10 +146,9 @@ Excluded from this plan:
   even for non-adopters.
 - **Tests:** Timed completion; structured comprehension probes; item nonresponse
   review; response-distribution and ceiling/floor review when pilot data exist.
-- **Acceptance criteria:** Testing produces a dated feedback log and a decision
-  memo identifying wording changes, routing failures, redundant items, and the
-  observed burden range. No item is retained solely because it appears in the
-  framework if testing shows it is not answerable or diagnostically distinct.
+- **Acceptance criteria:** A dated protocol, feedback template, and burden-log
+  structure are ready for use after the full five-phase package is complete.
+  No respondent findings or field-validity claims are implied at this stage.
 
 ### Phase 4: Specify scoring and measurement integrity
 
@@ -178,26 +179,27 @@ Excluded from this plan:
 
 ### Phase 5: Approve and package the field-testable instrument
 
-#### 5. Resolve open decisions and prepare the draft release
+#### 5. Package the pre-test draft release
 
 - **Files:** `global-survey/instrument/global-nso-ai-readiness-survey-draft.md`, `global-survey/README.md`, `global-survey/crosswalk/ai-readiness-spi-crosswalk.md`, `.cg-docs/research/scoping/global-nso-ai-readiness-survey.md`, `.cg-docs/research/normative-decisions/global-nso-ai-readiness-survey.md`, `.cg-docs/research/evidence/`, `.cg-docs/research/measurement/`, `.cg-docs/research/vintages/`
-- **Details:** Incorporate cognitive-test findings, finalize the candidate
-  count, approve Q12's core status, confirm the profile and score treatment,
-  and document all changes with dated decision IDs. Package the instrument,
-  response codes, crosswalk, scoring specification, provenance ledger, testing
-  evidence, and comparability metadata as a versioned draft. Keep public
-  reporting aggregate-first and analytically separate from SPI. Do not publish
-  country-level rankings or claim field validity before the approval gate.
+  **Details:** Package the instrument, response codes, crosswalk, scoring
+  specification, provenance ledger, testing protocol, and comparability
+  metadata as a coherent pre-test draft. Preserve the open status of Q12's
+  final fielding treatment, sparse-score publication thresholds, and any other
+  choices deliberately deferred to post-package cognitive testing. Document
+  all decisions already made with dated decision IDs. Keep public reporting
+  aggregate-first and analytically separate from SPI. Do not publish
+  country-level rankings or claim field validity before the later testing and
+  approval gate.
 - **Test Scenarios:** A clean reviewer checkout contains all referenced files;
   links resolve; the instrument and code use identical response codes;
   crosswalk dimensions match the final question set; unresolved claims and
   decisions are visibly flagged; future-wave change points are documented.
 - **Tests:** Markdown/link checks; YAML/CSV schema checks; clean-room scoring
   run on fixtures; provenance spot-check; final measurement-integrity review.
-- **Acceptance criteria:** The draft is ready for expert and UN-supported
-  review, with a complete question-level crosswalk, explicit scoring and
-  applicability rules, documented burden evidence, and no unrecorded normative
-  choices.
+- **Acceptance criteria:** The pre-test draft is ready for human cognitive
+  testing, with a complete question-level crosswalk, explicit scoring and
+  applicability rules, testing materials, and no unrecorded normative choices.
 
 ## Testing Strategy
 
@@ -223,8 +225,10 @@ Excluded from this plan:
 - **P1 scoring:** Test sparse-response handling, denominator logic, invalid
   response codes, and score suppression/caveat rules before any aggregate is
   computed.
-- **P2 usability:** Test translation readiness, respondent burden, accessibility,
-  product selection, and comprehension across varied NSO contexts.
+- **P2 usability:** Prepare the protocol for later testing of translation
+  readiness, respondent burden, accessibility, product selection, and
+  comprehension across varied NSO contexts. Do not claim these checks passed
+  before respondents complete the protocol.
 
 ## Normative Decisions
 
@@ -245,7 +249,8 @@ including:
 The plan does not commit to unresolved choices about the final question set,
 Q12's final fielding treatment, sparse-response publication thresholds, or the
 exact scoring treatment of any item whose response structure changes during
-testing. Those choices require explicit register entries before finalization.
+post-package testing. Those choices require explicit register entries before
+fielding or publication.
 
 ## Deliverables
 
@@ -255,7 +260,8 @@ testing. Those choices require explicit register entries before finalization.
 4. Cognitive-testing protocol, feedback log, and burden evidence.
 5. Deterministic scoring specification and tests.
 6. Weighting-sensitivity and vintage-comparability artifacts.
-7. Approved draft package ready for expert and UN-supported review.
+7. Pre-test draft package ready for human cognitive testing and later expert and
+  UN-supported review.
 
 ## Handoff
 

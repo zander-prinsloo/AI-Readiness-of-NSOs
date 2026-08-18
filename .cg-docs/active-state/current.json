@@ -2,27 +2,27 @@
   "schemaVersion": "compound-gpid-active-state-v1",
   "updatedAt": "2026-08-18T00:00:00Z",
   "workflow": "/cr-work",
-  "status": "blocked",
+  "status": "handoff",
   "branch": "research/global-nso-ai-readiness-survey",
   "plan": ".cg-docs/plans/2026-08-18-global-nso-ai-readiness-survey.md",
   "executionReport": ".cg-docs/work-reports/2026-08-18-global-nso-ai-readiness-survey.md",
-  "currentPhase": 3,
+  "currentPhase": 5,
   "evidenceStatus": [
     {"id": "V1", "status": "passed", "artifact": ".cg-docs/research/evidence/provenance-ledger.yaml"},
     {"id": "V2", "status": "passed", "artifact": ".cg-docs/research/evidence/claim-evidence-matrix.yaml"},
     {"id": "V3", "status": "passed", "artifact": "global-survey/crosswalk/ai-readiness-spi-crosswalk.md"},
-    {"id": "V4", "status": "ready_for_human_testing", "artifact": "global-survey/testing/cognitive-test-protocol.md"},
+    {"id": "V4", "status": "prepared_deferred", "artifact": "global-survey/testing/cognitive-test-protocol.md"},
     {"id": "V5", "status": "passed_provisional", "artifact": "global-survey/scoring/tests/test_score_survey.py"}
   ],
   "unresolvedDecisions": [
-    {"id": "Q12-fielding", "summary": "Confirm final fielding treatment of the frontier-access item after cognitive testing", "blocking": true},
-    {"id": "sparse-score-publication", "summary": "Set minimum response coverage and public score suppression/caveat rules", "blocking": true}
+    {"id": "Q12-fielding", "summary": "Confirm final fielding treatment of the frontier-access item after post-package cognitive testing", "blocking": false},
+    {"id": "sparse-score-publication", "summary": "Set minimum response coverage and public score suppression/caveat rules after post-package testing", "blocking": false}
   ],
   "artifactRefs": [
-    {"kind": "plan", "path": ".cg-docs/plans/2026-08-18-global-nso-ai-readiness-survey.md", "status": "active"},
-    {"kind": "execution-report", "path": ".cg-docs/work-reports/2026-08-18-global-nso-ai-readiness-survey.md", "status": "active"},
+    {"kind": "plan", "path": ".cg-docs/plans/2026-08-18-global-nso-ai-readiness-survey.md", "status": "completed"},
+    {"kind": "execution-report", "path": ".cg-docs/work-reports/2026-08-18-global-nso-ai-readiness-survey.md", "status": "handoff"},
     {"kind": "matrix", "path": ".cg-docs/research/scoping/global-nso-ai-readiness-survey-question-matrix.md", "status": "draft"},
     {"kind": "roadmap", "path": "roadmap.json", "status": "active"}
   ],
-  "nextCommand": "/cr-work phase3"
+  "nextCommand": "Run the prepared cognitive-testing protocol after the five-phase package review"
 }

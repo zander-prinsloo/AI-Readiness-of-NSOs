@@ -1,7 +1,7 @@
 ---
 date: 2026-08-18
 title: "Execution Report: Global NSO AI-Readiness Survey"
-status: active
+status: handoff
 plan: .cg-docs/plans/2026-08-18-global-nso-ai-readiness-survey.md
 workflow: /cr-work
 branch: research/global-nso-ai-readiness-survey
@@ -11,10 +11,10 @@ branch: research/global-nso-ai-readiness-survey
 
 ## Scope
 
-Implemented the evidence, draft-instrument, testing-protocol, and provisional
-scoring artifacts for the global NSO AI-readiness survey. The workflow is left
-at handoff because cognitive testing requires human respondents and has not
-been conducted in this workspace.
+Implemented the complete five-phase pre-test package for the global NSO
+AI-readiness survey. Human cognitive testing is deliberately deferred until
+after package completion and is not represented as completed evidence in this
+report.
 
 ## Completed In This Run
 
@@ -29,11 +29,12 @@ been conducted in this workspace.
 - Required weighting-sensitivity, cluster-validity, and vintage artifacts
   created with provisional/no-data status where appropriate.
 
-## Blocking Handoff
+## Deferred Follow-up
 
-Human cognitive testing remains outstanding. Do not claim field validity,
-country prevalence, rankings, or final Q12 treatment until respondent feedback,
-burden measurements, and the remaining normative decisions are recorded.
+Human cognitive testing remains a post-package follow-up. Do not claim field
+validity, country prevalence, rankings, or final Q12 treatment until respondent
+feedback, burden measurements, and the remaining normative decisions are
+recorded.
 
 ## Validation Results
 
@@ -52,9 +53,9 @@ Phase 4's provisional scorer was revalidated on 2026-08-18:
 - `PYTHONPATH=global-survey/scoring python3 -m pytest -q global-survey/scoring/tests/test_score_survey.py`: 4 passed.
 - Python diagnostics: no errors.
 
-Phase 4 is not marked complete because the sequential workflow gate requires
-Phase 3 cognitive testing first. Final scoring remains contingent on respondent
-feedback and the unresolved Q12 fielding and sparse-score publication decisions.
+Phase 4 was validated provisionally. Final scoring and fielding remain
+contingent on the later respondent exercise and the unresolved Q12 fielding and
+sparse-score publication decisions.
 
 ## Validation
 

@@ -1,19 +1,23 @@
 ---
 date: "2026-08-18"
 title: "Cognitive Testing Protocol: Global NSO AI-Readiness Survey"
-status: ready-for-testing
+status: deferred-until-package-complete
 ---
 
 # Cognitive Testing Protocol
 
 ## Purpose
 
-Assess whether a moderately informed NSO respondent can understand and answer
+Assess, after the full five-phase package is complete, whether a moderately
+informed NSO respondent can understand and answer
 G1, G2, and Q1-Q12 without an expert interviewer or multi-departmental meeting.
 This is a wording, routing, and burden exercise; it is not a prevalence survey
 and cannot establish global readiness levels.
 
 ## Suggested Participants
+
+This protocol is prepared now but is intentionally not executed during the
+five-phase package build.
 
 Use purposive recruitment across NSOs with variation in region, income context,
 digital infrastructure, AI activity, and respondent role. Seek respondents who

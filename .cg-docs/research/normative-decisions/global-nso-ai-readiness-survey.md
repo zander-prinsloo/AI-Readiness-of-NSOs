@@ -693,6 +693,23 @@ public comparisons are finalized.
 	to systematic structured training.
 - decided_on: 2026-08-18
 
+### ND-global-nso-ai-readiness-survey-051 — Defer human testing until package completion
+
+- study: global-nso-ai-readiness-survey
+- plan: .cg-docs/plans/2026-08-18-global-nso-ai-readiness-survey.md
+- applies_to: [Phase 3, Phase 5, cognitive-testing protocol, execution report]
+- category: workflow sequencing
+- decided_by: user
+- decision: Prepare the cognitive-testing protocol and materials during the
+	five-phase implementation, but conduct human testing only after all five
+	phases are complete.
+- justification: The instrument should be tested as a complete package rather
+	than repeatedly testing an interim draft during construction.
+- consequences: Phase 3 records preparation rather than respondent findings;
+	Q12 fielding, sparse-score publication thresholds, and wording changes remain
+	open until the later testing exercise.
+- decided_on: 2026-08-18
+
 ## Open Decisions
 
 | Decision point | Defensible options | Main consequence to resolve |
