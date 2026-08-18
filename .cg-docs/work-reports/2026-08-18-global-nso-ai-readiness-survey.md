@@ -35,6 +35,16 @@ Human cognitive testing remains outstanding. Do not claim field validity,
 country prevalence, rankings, or final Q12 treatment until respondent feedback,
 burden measurements, and the remaining normative decisions are recorded.
 
+## Validation Results
+
+- `PYTHONPATH=global-survey/scoring python3 -m pytest -q global-survey/scoring/tests/test_score_survey.py`: 4 passed.
+- `get_errors` reported no diagnostics for the created Python files and research
+  Markdown/YAML artifacts.
+- `git diff --check`: passed for the committed artifact slices.
+- PyYAML was unavailable in the environment, so response-code YAML parsing was
+  not executed; the YAML remains pending parser validation in CI or a configured
+  environment.
+
 ## Validation
 
 Validation commands and outcomes are recorded after artifact creation. No

@@ -9,6 +9,8 @@ language: "Python"
 estimated-effort: "medium"
 branch: "research/global-nso-ai-readiness-survey"
 phases: 5
+completed-phases: [1, 2]
+current-phase: 3
 tags: [research, measurement, survey, ai-readiness, spi, cross-country-comparability]
 ---
 <!-- Created: 2026-08-18 -->
