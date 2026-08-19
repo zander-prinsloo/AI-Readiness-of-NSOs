@@ -13,6 +13,13 @@ sources:
     sha256: "4dffe65192e5551469a95c8bdb33b32f34caa99c15d4892720dff8759746d16b"
     external_flag: false
     ingested_on: 2026-08-18
+  - id: AR-CTX-04
+    title: "Implementing the AI-Readiness Framework in Practice"
+    origin: repo-local
+    original_path: "framework/versions/v0.1.0/source/context/04-implementing-the-framework-in-practice.md"
+    sha256: "399ef83e5219cdeb7225cd02666666fb465dfc0b3d306f1b6cd4e3da313db3f7"
+    external_flag: false
+    ingested_on: 2026-08-18
   - id: AR-CTX-08
     title: "AI-Readiness Assessment Form"
     origin: repo-local
@@ -108,23 +115,37 @@ sources:
     title: "World Bank Statistical Performance Indicators overview"
     origin: external-opt-in
     original_path: "https://www.worldbank.org/en/programs/statistical-performance-indicators"
-    sha256: null
+    sha256: "f64451f30dbeab84aee29d75300d5bf012bca953dd8a34355a509aa096edc5ca"
     external_flag: true
-    hash_note: "Web retrieval hash was not captured; claims remain tied to the cited page and locator."
+    retrieval_method: "curl -L --fail --silent --show-error"
+    retrieved_on: 2026-08-18
+    hash_note: "SHA-256 is for the retrieved HTML response; page content may change over time."
     ingested_on: 2026-08-18
   - id: SPI-FRAMEWORK
     title: "World Bank Statistical Performance Indicators framework"
     origin: external-opt-in
     original_path: "https://www.worldbank.org/en/programs/statistical-performance-indicators/Framework"
-    sha256: null
+    sha256: "9bb87a9d2d47b064e05c8f495cefbeb5bb4aff52bcf8af61188df0c57aded075"
     external_flag: true
-    hash_note: "Web retrieval hash was not captured; claims remain tied to the cited page and locator."
+    retrieval_method: "curl -L --fail --silent --show-error"
+    retrieved_on: 2026-08-18
+    hash_note: "SHA-256 is for the retrieved HTML response; page content may change over time."
     ingested_on: 2026-08-18
   - id: SPI-ABOUT
     title: "World Bank Statistical Performance Indicators background and methodology"
     origin: external-opt-in
     original_path: "https://www.worldbank.org/en/programs/statistical-performance-indicators/about-spi"
-    sha256: null
+    sha256: "eadcec827e996e10858bb85e936db7e248d529fb82309cc63ea7261eea6f2fca"
     external_flag: true
-    hash_note: "Web retrieval hash was not captured; claims remain tied to the cited page and locator."
+    retrieval_method: "curl -L --fail --silent --show-error"
+    retrieved_on: 2026-08-18
+    hash_note: "SHA-256 is for the retrieved HTML response; page content may change over time."
+  - id: USER-NISR-PILOT
+    title: "NISR Rwanda pilot statement supplied by user"
+    origin: user-provided
+    original_path: "Current-session user instruction dated 2026-08-18"
+    sha256: null
+    external_flag: false
+    ingested_on: 2026-08-18
+    hash_note: "Human-provided project context; an approved internal pilot locator should be added before external circulation."
     ingested_on: 2026-08-18

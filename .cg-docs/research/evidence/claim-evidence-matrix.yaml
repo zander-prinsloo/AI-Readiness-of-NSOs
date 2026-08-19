@@ -81,3 +81,58 @@ claims:
         quote: "national statistical systems"
         supports: true
     verified_on: 2026-08-18
+  - id: C008
+    statement: "The SPI defines statistical performance by how well, how broadly, and how frequently national statistical systems collect, produce, and disseminate high-quality data in a publicly accessible manner."
+    type: methodological
+    status: verified
+    evidence:
+      - source_id: SPI-ABOUT
+        locator: "Question 2, What is statistical performance, and why does it matter?"
+        quote: "The statistical performance of economies is defined here by how well, how broadly, and how frequently national statistical systems collect, produce, and disseminate high-quality data in a publicly accessible manner."
+        supports: true
+    verified_on: 2026-08-18
+  - id: C009
+    statement: "The SPI organizes statistical-system performance through five pillars: Data Use, Data Services, Data Products, Data Sources, and Data Infrastructure."
+    type: methodological
+    status: verified
+    evidence:
+      - source_id: SPI-ABOUT
+        locator: "Question 4, Difference between SPI and Statistical Capacity Index"
+        quote: "It uses 51 indicators to assess performance organized according to five pillars: data use, data services, data products, data sources, and data infrastructure."
+        supports: true
+      - source_id: SPI-FRAMEWORK
+        locator: "Framework page, PILLARS and DIMENSIONS matrix"
+        quote: "PILLARS ... Data Use ... Data Services ... Data Products ... Data Sources ... Data Infrastructure"
+        supports: true
+    verified_on: 2026-08-18
+  - id: C010
+    statement: "The SPI is a framework of five pillars and 22 dimensions for assessing the maturity of national statistical systems."
+    type: methodological
+    status: verified
+    evidence:
+      - source_id: SPI-FRAMEWORK
+        locator: "Framework page, opening description"
+        quote: "The Statistical Performance Indicators (SPI) is a framework of 5 pillars and 22 dimensions to assess the maturity of national statistical systems."
+        supports: true
+    verified_on: 2026-08-18
+  - id: C011
+    statement: "The in-depth AI-readiness assessment is designed to involve the people best placed to respond to each dimension and to support evidence-based action planning."
+    type: methodological
+    status: verified
+    evidence:
+      - source_id: AR-CTX-04
+        locator: "Section 4, opening paragraph"
+        quote: "the best placed people to respond to each dimension are involved"
+        supports: true
+    verified_on: 2026-08-18
+  - id: C012
+    statement: "The AI-readiness framework has already been piloted with NISR in Rwanda."
+    type: methodological
+    status: verified
+    evidence:
+      - source_id: USER-NISR-PILOT
+        locator: "Current-session user instruction dated 2026-08-18"
+        quote: "We have already piloted at NISR in Rwanda"
+        supports: true
+    verified_by: user
+    verified_on: 2026-08-18

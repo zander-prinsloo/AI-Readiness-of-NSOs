@@ -1,0 +1,256 @@
+---
+created: "2026-08-18"
+---
+
+## Statistical performance in an AI-mediated era {.title-slide}
+
+<div class="title-kicker">AI READINESS FOR NATIONAL STATISTICAL ORGANIZATIONS</div>
+
+```{=html}
+<div class="title-signal" aria-hidden="true">
+	<span class="signal-line line-a"></span>
+	<span class="signal-line line-b"></span>
+	<span class="signal-line line-c"></span>
+	<span class="signal-node node-a"></span>
+	<span class="signal-node node-b"></span>
+	<span class="signal-node node-c"></span>
+	<span class="signal-node node-d"></span>
+</div>
+```
+
+<div class="title-statement">AI is changing how official statistics are produced, found, understood, and used.</div>
+<div class="title-footer">World Bank Development Data Group</div>
+
+<aside class="notes">
+Open with the change in the operating environment. The question is how statistical systems continue to create public value as AI becomes part of production and access.
+</aside>
+
+## AI can move the performance frontier {.opportunity}
+
+<p class="lede">An opportunity for greater statistical performance</p>
+
+```{=html}
+<div class="opportunity-grid">
+	<div class="opportunity-item"><span class="opportunity-number">01</span><span>Faster<br><strong>Production cycles</strong></span></div>
+	<div class="opportunity-item"><span class="opportunity-number">02</span><span>More accessible<br><strong>Statistical services</strong></span></div>
+	<div class="opportunity-item"><span class="opportunity-number">03</span><span>Richer<br><strong>Analytical reach</strong></span></div>
+	<div class="opportunity-item"><span class="opportunity-number">04</span><span>More responsive<br><strong>Data sources</strong></span></div>
+	<div class="opportunity-item"><span class="opportunity-number">05</span><span>More time for<br><strong>Expert judgment</strong></span></div>
+</div>
+```
+
+```{=html}
+<div class="outcome-strip"><span>AI potential</span><span class="strip-arrow" aria-hidden="true">→</span><strong>Better statistical performance</strong></div>
+```
+
+<aside class="notes">
+Present these as plausible capability channels, not measured effect sizes. The slide should feel energetic and practical without promising automatic gains.
+</aside>
+
+## Using the SPI framework to understand AI impact {.value-chain-slide}
+
+<p class="lede compact">Statistical performance is a system: infrastructure and sources enable products and services that create value through use.</p>
+
+```{=html}
+<div class="value-chain">
+	<div class="chain-node"><span class="node-index">PILLAR 5</span><span class="node-label">Data Infrastructure</span><span class="node-subtitle">Foundation</span></div>
+	<div class="chain-node"><span class="node-index">PILLAR 4</span><span class="node-label">Data Sources</span><span class="node-subtitle">Inputs</span></div>
+	<div class="chain-node"><span class="node-index">PILLAR 3</span><span class="node-label">Data Products</span><span class="node-subtitle">Outputs</span></div>
+	<div class="chain-node"><span class="node-index">PILLAR 2</span><span class="node-label">Data Services</span><span class="node-subtitle">Interfaces</span></div>
+	<div class="chain-node purpose"><span class="node-index">PILLAR 1</span><span class="node-label">Data Use</span><span class="node-subtitle">Public value</span></div>
+</div>
+```
+
+```{=html}
+<div class="chain-caption"><span class="caption-foundation">Infrastructure is the foundation</span><span class="caption-purpose">Impact and use first</span></div>
+```
+
+<aside class="notes">
+The SPI presents Data Use first because impact and user value are the purpose of a statistical system. The visual follows the published order: Data Use (Pillar 1), Data Services (Pillar 2), Data Products (Pillar 3), Data Sources (Pillar 4), and Data Infrastructure (Pillar 5). Infrastructure is the foundation even though it appears last in the SPI ordering.
+</aside>
+
+## AI touches the whole chain {.channels-slide}
+
+<p class="lede compact">AI changes both how official statistics are made and how they travel into decisions.</p>
+
+```{=html}
+<div class="impact-map">
+	<div class="impact-map-head">
+		<div class="impact-map-label"><span>SPI FRAMEWORK</span><small>Foundation → impact</small></div>
+		<div class="impact-axis"><span><b>P5</b> Infrastructure</span><span><b>P4</b> Sources</span><span><b>P3</b> Products</span><span><b>P2</b> Services</span><span><b>P1</b> Use</span></div>
+	</div>
+	<div class="impact-map-row ai-data-row">
+		<div class="impact-row-label"><span class="impact-kicker">AI FOR DATA</span><strong>Use AI inside the system</strong><small>Where capability improves production</small></div>
+		<div class="impact-cell"><b>Equip</b><span>Governance, skills, secure tools</span></div>
+		<div class="impact-cell"><b>Expand</b><span>Administrative, geospatial, and text sources</span></div>
+		<div class="impact-cell"><b>Accelerate</b><span>Coding, validation, imputation, nowcasting</span></div>
+		<div class="impact-cell"><b>Reach</b><span>Translation, search, and assisted services</span></div>
+		<div class="impact-cell"><b>Respond</b><span>Faster, more relevant statistics</span></div>
+	</div>
+	<div class="impact-map-row data-ai-row">
+		<div class="impact-row-label"><span class="impact-kicker">DATA FOR AI</span><strong>Make statistics fit for AI use</strong><small>Where products become reliable inputs</small></div>
+		<div class="impact-cell"><b>Standardize</b><span>Metadata, licensing, and provenance</span></div>
+		<div class="impact-cell"><b>Curate</b><span>Lineage, quality, and representativeness</span></div>
+		<div class="impact-cell"><b>Describe</b><span>Machine-readable context and quality flags</span></div>
+		<div class="impact-cell"><b>Expose</b><span>Catalogues, APIs, and agent access</span></div>
+		<div class="impact-cell"><b>Ground</b><span>Authoritative answers, reuse, and trust</span></div>
+	</div>
+</div>
+```
+
+```{=html}
+<div class="impact-takeaway"><strong>One chain. Two directions of change.</strong><span>AI can improve internal production and external use at the same time.</span></div>
+```
+
+<aside class="notes">
+This is the conceptual bridge from SPI to the assessment. AI is a cross-cutting driver affecting institutions, sources, products, services, and users; it is not a sixth pillar.
+</aside>
+
+## Readiness determines whether AI creates value {.risk-slide}
+
+<p class="lede compact">The same AI capability can accelerate performance — or accelerate risk.</p>
+
+```{=html}
+<div class="performance-split">
+	<div class="performance-column opportunity-column">
+		<div class="performance-heading"><span class="performance-index">01</span><div><span class="performance-kicker">WITH READINESS</span><h3>Opportunity compounds</h3></div></div>
+		<div class="performance-list">
+			<div><b>Faster production</b><span>Automated validation, coding, imputation, and nowcasting.</span></div>
+			<div><b>Wider access</b><span>Search, translation, and conversational statistical services.</span></div>
+			<div><b>Stronger data-to-decision links</b><span>Machine-ready products that can ground analysis in official data.</span></div>
+		</div>
+	</div>
+	<div class="performance-column risk-column">
+		<div class="performance-heading"><span class="performance-index">02</span><div><span class="performance-kicker">WITHOUT READINESS</span><h3>Risk compounds</h3></div></div>
+		<div class="performance-list">
+			<div><b>Shadow AI</b><span>Unapproved tools can expose confidential data and weaken accountability.</span></div>
+			<div><b>Silent quality failures</b><span>Bias, hallucinations, drift, and undocumented changes can scale quickly.</span></div>
+			<div><b>Stranded investment</b><span>Pilots without skills, funding, or operations do not become capability.</span></div>
+		</div>
+	</div>
+</div>
+```
+
+```{=html}
+<div class="readiness-action"><span>AI potential</span><span class="risk-arrow" aria-hidden="true">→</span><strong>Readiness</strong><span class="risk-arrow" aria-hidden="true">→</span><strong>Performance</strong><em>Build the conditions before scaling the tools.</em></div>
+```
+
+<aside class="notes">
+Mention shadow AI as the reason readiness matters, not as the main story. Do not imply that AI adoption itself improves performance.
+</aside>
+
+## AI readiness is a diagnostic layer {.diagnostic-slide}
+
+<p class="lede compact">The assessment diagnoses the conditions that help statistical performance keep pace with an AI-mediated environment.</p>
+
+```{=html}
+<div class="diagnostic-stack">
+	<div class="diagnostic-layer performance"><span class="layer-number">01</span><div><strong>Statistical performance</strong><span>What the system delivers and how it creates value</span></div></div>
+	<div class="diagnostic-layer readiness"><span class="layer-number">02</span><div><strong>AI readiness</strong><span>Institutional and product conditions for responsible integration</span></div></div>
+	<div class="diagnostic-layer adoption"><span class="layer-number">03</span><div><strong>Responsible adoption</strong><span>How those conditions are translated into practice</span></div></div>
+</div>
+```
+
+<aside class="notes">
+Keep the distinction crisp: the assessment diagnoses conditions for performance in an AI-mediated environment and does not reward technology adoption by itself.
+</aside>
+
+## Two pillars organize the assessment {.pillars-slide}
+
+<p class="lede compact">AI readiness asks two practical questions: Can the NSO use AI responsibly? Can AI use official statistics reliably?</p>
+
+```{=html}
+<div class="pillar-architecture">
+	<div class="pillar-question institutional-question">
+		<div class="pillar-question-head"><span>PILLAR I</span><strong>AI FOR DATA</strong></div>
+		<h3>Can the NSO use AI responsibly?</h3>
+		<p>Build the institutional capacity to act through strategy, law, skills, technology, resources, and partnerships.</p>
+		<div class="pillar-question-foot"><span>Institutional foundations</span><b>Capacity to act</b></div>
+	</div>
+	<div class="pillar-axis"><span>AI</span><strong>READINESS</strong><span class="pillar-axis-arrow">↔</span><small>Continuous adaptation</small></div>
+	<div class="pillar-question product-question">
+		<div class="pillar-question-head"><span>PILLAR II</span><strong>DATA FOR AI</strong></div>
+		<h3>Can AI use official statistics reliably?</h3>
+		<p>Make products and services discoverable, interpretable, accessible, and trusted as inputs to AI applications.</p>
+		<div class="pillar-question-foot"><span>Machine-ready outputs</span><b>Capacity to serve</b></div>
+	</div>
+</div>
+```
+
+<aside class="notes">
+This is the first explicit framework reveal. Keep the pillar names large and let the dimensions arrive on the next slide.
+</aside>
+
+## Twelve dimensions make readiness actionable {.taxonomy-slide}
+
+<p class="lede compact">The framework turns two questions into twelve places to act.</p>
+
+```{=html}
+<div class="taxonomy-board">
+	<div class="taxonomy-board-head institutional-head"><span>PILLAR I · AI FOR DATA</span><strong>Institutional readiness</strong><small>Can the NSO build the capacity to act?</small></div>
+	<div class="taxonomy-board-head product-head"><span>PILLAR II · DATA FOR AI</span><strong>AI-ready products and services</strong><small>Can official statistics serve as reliable inputs?</small></div>
+	<div class="taxonomy-row"><div class="dimension-item institutional-item"><span>1.1</span><strong>Strategy and Governance</strong></div><div class="dimension-item product-item"><span>2.1</span><strong>Metadata Standards and Classifications</strong></div></div>
+	<div class="taxonomy-row"><div class="dimension-item institutional-item"><span>1.2</span><strong>Legal Environment</strong></div><div class="dimension-item product-item"><span>2.2</span><strong>Quality Control Procedures</strong></div></div>
+	<div class="taxonomy-row"><div class="dimension-item institutional-item"><span>1.3</span><strong>Skills and Capacity</strong></div><div class="dimension-item product-item"><span>2.3</span><strong>Searchable Data Catalog</strong></div></div>
+	<div class="taxonomy-row"><div class="dimension-item institutional-item"><span>1.4</span><strong>Technical Environment</strong></div><div class="dimension-item product-item"><span>2.4</span><strong>API Access</strong></div></div>
+	<div class="taxonomy-row"><div class="dimension-item institutional-item"><span>1.5</span><strong>Funding and Resources</strong></div><div class="dimension-item product-item"><span>2.5</span><strong>Agentic AI Access and Generative AI Dissemination</strong></div></div>
+	<div class="taxonomy-row"><div class="dimension-item institutional-item"><span>1.6</span><strong>Partnerships</strong></div><div class="dimension-item product-item"><span>2.6</span><strong>Data Licensing</strong></div></div>
+</div>
+```
+
+```{=html}
+<div class="taxonomy-footer"><span>Institutional foundations</span><i></i><strong>Actionable diagnostic</strong><i></i><span>Machine-ready outputs</span></div>
+```
+
+<aside class="notes">
+Show breadth without narrating every question. Emphasize that the dimensions create actionable conversations across leadership, legal, technical, data, and dissemination teams.
+</aside>
+
+## Assessment turns diagnosis into action {.pathway-slide}
+
+<p class="lede compact">A country assessment is a structured conversation about what to build next.</p>
+
+```{=html}
+<div class="pathway">
+	<div class="pathway-step"><span>01</span><strong>Engage<br>experts</strong></div>
+	<div class="pathway-step"><span>02</span><strong>Gather<br>evidence</strong></div>
+	<div class="pathway-step"><span>03</span><strong>Assess<br>maturity</strong></div>
+	<div class="pathway-step"><span>04</span><strong>Surface<br>gaps</strong></div>
+	<div class="pathway-step"><span>05</span><strong>Prioritize<br>operations</strong></div>
+	<div class="pathway-step final"><span>06</span><strong>Track<br>progress</strong></div>
+</div>
+```
+
+```{=html}
+<div class="pathway-outcome"><span>Framework dimensions</span><span class="path-arrow" aria-hidden="true">→</span><strong>Tangible institutional change</strong></div>
+```
+
+<aside class="notes">
+Explain that the in-depth assessment is expert-led and multi-departmental, with notes and documentary evidence supporting action planning. The assessment connects framework dimensions to practical interventions in governance, skills, infrastructure, data products, and services.
+</aside>
+
+## From readiness to results {.closing-slide}
+
+```{=html}
+<div class="closing-layout">
+	<div class="closing-copy">
+		<span class="closing-kicker">FROM DIAGNOSIS TO DELIVERY</span>
+		<p class="closing-statement">Assess.<br>Prioritize.<br>Build.<br>Improve.</p>
+		<p class="closing-support">Connect insight to operations that build AI readiness and statistical capacity, producing tangible impact inside national statistical organizations.</p>
+	</div>
+	<div class="closing-flow">
+		<div class="closing-flow-step"><span>01</span><strong>Assess</strong><small>Establish the baseline</small></div>
+		<div class="closing-flow-step"><span>02</span><strong>Prioritize</strong><small>Focus the effort</small></div>
+		<div class="closing-flow-step"><span>03</span><strong>Build</strong><small>Connect operations</small></div>
+		<div class="closing-flow-step final-step"><span>04</span><strong>Improve</strong><small>Strengthen performance</small></div>
+	</div>
+</div>
+```
+
+```{=html}
+<div class="closing-footer"><div class="pilot-badge"><span>PILOTED IN PRACTICE</span><strong>NISR · Rwanda</strong></div><div class="closing-footer-note">A shared framework for turning readiness into results.</div></div>
+```
+
+<aside class="notes">
+Close with the work's practical ambition. The deck is informative, not a formal request; the intended response is interest in collaboration, implementation, and connecting the assessment to operations that improve NSO capability.
+</aside>
