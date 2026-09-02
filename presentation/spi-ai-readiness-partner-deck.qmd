@@ -1,5 +1,7 @@
 ---
 created: "2026-08-18"
+version: "v0.1.0"
+framework_version: "v0.1.0"
 ---
 
 ## Statistical performance in an AI-mediated era {.title-slide}
@@ -19,7 +21,7 @@ created: "2026-08-18"
 ```
 
 <div class="title-statement">AI is changing how official statistics are produced, found, understood, and used.</div>
-<div class="title-footer">World Bank Development Data Group</div>
+<div class="title-footer">World Bank Development Data Group <span>/</span> Version v0.1.0</div>
 
 <aside class="notes">
 Open with the change in the operating environment. The question is how statistical systems continue to create public value as AI becomes part of production and access.
