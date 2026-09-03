@@ -82,3 +82,14 @@ rsconnect/
 .opencode/opencode.json
 .opencode/shared
 .opencode/skills
+
+# Partner-specific presentations and working materials (private; all contents)
+/partner-presentations/*
+
+# FCSC UAE partner research records and working artifacts (private)
+/.cg-docs/brainstorms/*fcsc-uae*
+/.cg-docs/plans/*fcsc-uae*
+/.cg-docs/research/evidence/*fcsc-uae*
+/.cg-docs/research/normative-decisions/fcsc-uae-*
+/.cg-docs/research/scoping/fcsc-uae-*
+/.cg-docs/research/specifications/*fcsc-uae*

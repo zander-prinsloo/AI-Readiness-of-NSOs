@@ -1,0 +1,247 @@
+{
+  "edge_count": 4,
+  "edges": [
+    {
+      "edge_type": "reviews",
+      "source": ".cg-docs/reviews/2026-08-11-assessment-framework-v0.1.0-review.md",
+      "target": ".cg-docs/plans/2026-08-11-assessment-framework-v0.1.0.md",
+      "target_missing": false
+    },
+    {
+      "edge_type": "references",
+      "source": ".cg-docs/brainstorms/2026-08-18-global-nso-ai-readiness-survey.md",
+      "target": ".cg-docs/plans/2026-08-18-global-nso-ai-readiness-survey.md",
+      "target_missing": false
+    },
+    {
+      "edge_type": "references",
+      "source": ".cg-docs/brainstorms/2026-08-18-global-nso-ai-readiness-survey.md",
+      "target": ".cg-docs/reviews/2026-08-18-global-nso-ai-readiness-survey.md",
+      "target_missing": false
+    },
+    {
+      "edge_type": "references",
+      "source": ".cg-docs/plans/2026-08-18-global-nso-ai-readiness-survey.md",
+      "target": ".cg-docs/reviews/2026-08-18-global-nso-ai-readiness-survey.md",
+      "target_missing": false
+    }
+  ],
+  "entities": [
+    {
+      "date": "2026-08-11",
+      "entity_type": "brainstorm",
+      "path": ".cg-docs/brainstorms/2026-08-11-versioned-assessment-framework.md",
+      "slug": "2026-08-11-versioned-assessment-framework",
+      "status": "decided",
+      "summary": "<!-- Created: 2026-08-11 -->",
+      "tags": [
+        "assessment-framework",
+        "reference-guide",
+        "versioning",
+        "markdown",
+        "pandoc",
+        "quarto",
+        "github-releases",
+        "reproducibility"
+      ],
+      "title": "Versioned AI-Readiness Assessment Framework",
+      "top_keywords": [
+        "source",
+        "approach",
+        "readiness assessment framework",
+        "versioned",
+        "reference-guide-manifest.json",
+        "framework",
+        "assessment",
+        "ai-readiness",
+        "outputs",
+        "tags"
+      ]
+    },
+    {
+      "date": "2026-08-18",
+      "entity_type": "brainstorm",
+      "path": ".cg-docs/brainstorms/2026-08-18-global-nso-ai-readiness-survey.md",
+      "slug": "2026-08-18-global-nso-ai-readiness-survey",
+      "status": "active",
+      "summary": "What short, globally comparable set of questions can diagnose the AI-readiness of national statistical offices in UN member states, identify capacity-support needs, route selected NSOs toward an in-depth assessment, and inform a future report to the UN Statistical Commission?",
+      "tags": [],
+      "title": "Global NSO AI-Readiness Survey",
+      "top_keywords": [
+        "unknown",
+        "global",
+        "readiness survey",
+        "ai-readiness",
+        "nso",
+        "survey",
+        "global-nso-ai-readiness-survey.md",
+        "research",
+        "question",
+        "framework"
+      ]
+    },
+    {
+      "date": "2026-08-11",
+      "entity_type": "plan",
+      "path": ".cg-docs/plans/2026-08-11-assessment-framework-v0.1.0.md",
+      "slug": "2026-08-11-assessment-framework-v0.1.0",
+      "status": "active",
+      "summary": "<!-- Created: 2026-08-11 -->",
+      "tags": [
+        "assessment-framework",
+        "reference-guide",
+        "versioning",
+        "markdown",
+        "quarto",
+        "pandoc",
+        "docx",
+        "pdf",
+        "github-actions",
+        "github-releases"
+      ],
+      "title": "Implement Versioned AI-Readiness Assessment Framework v0.1.0",
+      "top_keywords": [
+        "test scenarios",
+        "version.yaml",
+        "readme.md",
+        "phase",
+        "reference-guide-manifest.json",
+        "framework/readme.md",
+        "framework/versions/v0.1.0/version.yaml",
+        ".github/workflows/framework.yml",
+        "implement",
+        "framework/changelog.md"
+      ]
+    },
+    {
+      "date": "2026-08-18",
+      "entity_type": "plan",
+      "path": ".cg-docs/plans/2026-08-18-global-nso-ai-readiness-survey.md",
+      "slug": "2026-08-18-global-nso-ai-readiness-survey",
+      "status": "completed",
+      "summary": "<!-- Created: 2026-08-18 -->",
+      "tags": [
+        "research",
+        "measurement",
+        "survey",
+        "ai-readiness",
+        "spi",
+        "cross-country-comparability"
+      ],
+      "title": "Develop Global NSO AI-Readiness Survey",
+      "top_keywords": [
+        "not applicable",
+        "unknown",
+        "phase",
+        "test scenarios",
+        ".cg-docs/research/normative-decisions/global-nso-ai-readiness-survey.md",
+        "global-nso-ai-readiness-survey.md",
+        "ai-readiness",
+        "survey",
+        "testing",
+        "scoring"
+      ]
+    },
+    {
+      "date": "2026-08-11",
+      "entity_type": "review",
+      "path": ".cg-docs/reviews/2026-08-11-assessment-framework-v0.1.0-review.md",
+      "slug": "2026-08-11-assessment-framework-v0.1.0-review",
+      "status": "",
+      "summary": "**Review mode**: full **Files reviewed**: canonical framework source/build/release files, tests, workflow, Makefile, and maintenance documentation. Generated DOCX/PDF bodies were excluded. **Findings**: 23 (P0: 0, P1: 10, P2: 12, P3: 1)",
+      "tags": [],
+      "title": "2026-08-11-assessment-framework-v0.1.0-review",
+      "top_keywords": [
+        "verify_outputs.py",
+        "framework.yml",
+        "validate_reference_guide.py",
+        "assemble_reference_guide.py",
+        "version.yaml",
+        "release.md",
+        "render_reference_guide.sh",
+        "readme.md",
+        "test_verify_outputs.py",
+        "open"
+      ]
+    },
+    {
+      "date": "2026-08-18",
+      "entity_type": "review",
+      "path": ".cg-docs/reviews/2026-08-18-global-nso-ai-readiness-survey.md",
+      "slug": "2026-08-18-global-nso-ai-readiness-survey",
+      "status": "",
+      "summary": "**[P0.1]** [score_survey.py](global-survey/scoring/score_survey.py#L50) — Applicability routing is not enforced. The scorer accepts `Not applicable` for any Q1-Q12 item and never checks G1, despite Q6/Q12 activity-dependent rules in [response-codes.yaml](global-survey/instrument/response-codes.yaml#L47). A non-adopter can therefore receive a substantive Q12 score or omit foundational items, changing denominators silently.",
+      "tags": [],
+      "title": "Global NSO AI-Readiness Survey Package Review",
+      "top_keywords": [
+        "score_survey.py",
+        "response-codes.yaml",
+        "ai-readiness-spi-crosswalk.md",
+        "review",
+        "2026-08-18-global-nso-ai-readiness-survey.md",
+        "not applicable",
+        "provenance-ledger.yaml",
+        "claim-evidence-matrix.yaml",
+        "global-nso-ai-readiness-survey-draft.md",
+        "global-nso-ai-readiness-survey-vintage-manifest.yaml"
+      ]
+    },
+    {
+      "date": "2026-08-18",
+      "entity_type": "solution",
+      "path": ".cg-docs/solutions/data-quality/2026-08-18-survey-response-contract-and-routing.md",
+      "slug": "2026-08-18-survey-response-contract-and-routing",
+      "status": "",
+      "summary": "A global NSO readiness survey package had a respondent-facing instrument, `response-codes.yaml`, a Python scorer, tests, and measurement documentation. The artifacts appeared coherent individually, but the scorer accepted a broader set of states than the instrument intended: - G2 was defined as separate use-pattern and governance fields but was passed through as one opaque scalar. - Q6 and Q12 were activity-dependent, but the scorer did not inspect G1 before accepting `Not applicable` or substantive responses. - Missing responses, `Unknown`, and `Not applicable` all became the same `None` value. - Q8-Q11 required one shared named product, but the scoring interface did not...",
+      "tags": [
+        "survey",
+        "response-contract",
+        "applicability",
+        "missingness",
+        "scoring",
+        "provenance",
+        "comparability"
+      ],
+      "title": "Make Survey Response Contracts Executable and Routing-Aware",
+      "top_keywords": [
+        "not applicable",
+        "response",
+        "executable",
+        "survey",
+        "contract",
+        "unknown",
+        "make survey response contracts executable",
+        "provenance",
+        "contracts",
+        "routing-aware"
+      ]
+    },
+    {
+      "date": "",
+      "entity_type": "feature",
+      "path": "roadmap.json#initial-focus",
+      "slug": "initial-focus",
+      "status": "active",
+      "summary": "Include v0.1.0 of the AI-Readiness Assessment",
+      "tags": [],
+      "title": "Include v0.1.0 of the AI-Readiness Assessment",
+      "top_keywords": [
+        "readiness assessment\nmilestone",
+        "readiness assessment\nobjective",
+        "readiness assessment",
+        "include",
+        "ai-readiness",
+        "assessment",
+        "feature",
+        "milestone",
+        "objective",
+        "repo"
+      ]
+    }
+  ],
+  "entity_count": 8,
+  "generated": "2026-08-18",
+  "schema_version": "0.2.0",
+  "topic_count": 0,
+  "topics": []
+}

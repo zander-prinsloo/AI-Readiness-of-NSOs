@@ -1,0 +1,7 @@
+study: "global-nso-ai-readiness-survey"
+status: "not_applicable"
+reason: "The baseline instrument does not assign clusters or latent classes. It reports item and pillar profiles plus a secondary continuous summary."
+selected_k: null
+candidates: []
+indices: {}
+stability: {}

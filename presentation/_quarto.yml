@@ -1,0 +1,21 @@
+created: "2026-08-18"
+project:
+  type: default
+  output-dir: _site
+format:
+  revealjs:
+    theme: [default, styles.scss]
+    width: 1600
+    height: 900
+    title-slide: false
+    margin: 0.06
+    center: false
+    slide-number: c/t
+    controls: true
+    progress: true
+    navigation-mode: linear
+    transition: fade
+    background-transition: fade
+    incremental: false
+    embed-resources: true
+    self-contained: true

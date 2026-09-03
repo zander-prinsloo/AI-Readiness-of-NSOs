@@ -1,0 +1,33 @@
+study: "global-nso-ai-readiness-survey"
+status: "planned-no-respondent-data"
+baseline:
+  weighting: "equal across substantive scored items"
+  normalization: "ordinal-linear-0-3"
+  aggregation: "arithmetic mean"
+  excluded_from_score: ["G1", "G2", "Unknown", "Not applicable"]
+scenarios:
+  - id: "exclude-frontier-item"
+    weighting: "equal across Q1-Q11"
+    normalization: "ordinal-linear-0-3"
+    aggregation: "arithmetic mean"
+    rank_correlation_vs_baseline: null
+    max_rank_shift: null
+    purpose: "Assess the effect of retaining Q12 after cognitive testing."
+  - id: "pillar-balanced"
+    weighting: "equal within each AI-readiness pillar, equal pillar weights"
+    normalization: "ordinal-linear-0-3"
+    aggregation: "nested arithmetic mean"
+    rank_correlation_vs_baseline: null
+    max_rank_shift: null
+    purpose: "Check whether item-count imbalance changes future profiles."
+  - id: "profile-only"
+    weighting: "none"
+    normalization: "not applicable"
+    aggregation: "not applicable"
+    rank_correlation_vs_baseline: null
+    max_rank_shift: null
+    purpose: "Primary diagnostic reporting without a headline ranking."
+notes:
+  - "No respondent data exist; rank statistics must not be invented."
+  - "G2 is an adoption and governance profile and is never included in the readiness score."
+  - "Any final item addition, removal, or reweighting requires a normative register update."
