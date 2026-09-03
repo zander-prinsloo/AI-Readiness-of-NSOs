@@ -1,13 +1,13 @@
 ---
 created: "2026-09-02"
-title: "AI-Readiness Framework Briefing"
+title: "AI-Readiness Full Framework Presentation"
 framework_version: "v0.1.0"
 ---
 
-# AI-Readiness Framework Briefing
+# AI-Readiness Full Framework Presentation
 
 This is the source map for the leadership-facing PowerPoint briefing generated
-by `ai-readiness-framework-briefing.py`.
+by `AI-Readiness-Full-Framework-Presentation.py`.
 
 ## Purpose
 
@@ -54,7 +54,7 @@ the A-D rubrics, N/A rules, subquestions, evidence fields, and notes.
 From the repository root:
 
 ```sh
-python3 presentation/ai-readiness-framework-briefing.py
+python3 presentation/AI-Readiness-Full-Framework-Presentation.py
 ```
 
-The generated file is `presentation/ai-readiness-framework-briefing.pptx`.
+The generated file is `presentation/AI-Readiness-Full-Framework-Presentation.pptx`.
