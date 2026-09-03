@@ -1,6 +1,6 @@
 # 🧠 Project Brain
 
-_Generated 2026-08-18 · 8 entities · 0 topics · 4 edges_
+_Generated 2026-09-03 · 11 entities · 1 topics · 6 edges_
 
 ## How to Use
 
@@ -13,22 +13,24 @@ _Generated 2026-08-18 · 8 entities · 0 topics · 4 edges_
 
 | # | Topic | Entities | File |
 |---|-------|----------|------|
+| 1 | [Phase / Test Scenarios / Ai-Readiness](BRAIN-01.md#phase-test-scenarios-ai-readiness) | 5 | BRAIN-01.md |
 
 ## Entity Summary
 
 | Type | Count |
 |------|-------|
-| brainstorm | 2 |
+| brainstorm | 4 |
 | feature | 1 |
-| plan | 2 |
+| plan | 3 |
 | review | 2 |
 | solution | 1 |
 
-_8 entities not assigned to any topic_
+_6 entities not assigned to any topic_
 
 ## Relationship Summary
 
 | Edge Type | Count |
 |-----------|-------|
-| references | 3 |
+| decided_from | 1 |
+| references | 4 |
 | reviews | 1 |

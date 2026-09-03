@@ -1,6 +1,11 @@
 # 🧠 Project Brain — Chronological Log
 
-_Generated 2026-08-18 · 7 artifacts (newest first) + 1 roadmap features_
+_Generated 2026-09-03 · 10 artifacts (newest first) + 1 roadmap features_
+
+## undated
+
+- **[FCSC UAE AI-Enabled Official Statistics Partner Deck](.cg-docs/brainstorms/2026-08-31-fcsc-uae-ai-enabled-official-statistics.md)** · `brainstorm` · _approved_ · `—`
+  > How can the existing SPI-grounded AI-readiness presentation be adapted for the Federal Competitiveness and Statistics…
 
 ## 2026-08-18
 
@@ -12,6 +17,10 @@ _Generated 2026-08-18 · 7 artifacts (newest first) + 1 roadmap features_
   > **[P0.1]** [score_survey.py](global-survey/scoring/score_survey.py#L50) — Applicability routing is not enforced. The …
 - **[Make Survey Response Contracts Executable and Routing-Aware](.cg-docs/solutions/data-quality/2026-08-18-survey-response-contract-and-routing.md)** · `solution` · _—_ · `2026-08-18`
   > A global NSO readiness survey package had a respondent-facing instrument, `response-codes.yaml`, a Python scorer, tes…
+- **[SPI-Grounded AI-Readiness Partner Deck](.cg-docs/brainstorms/2026-08-18-spi-ai-readiness-partner-deck.md)** · `brainstorm` · _approved_ · `2026-08-18`
+  > How can the v0.1.0 AI-Readiness Assessment for National Statistical Organizations be presented to senior partners so …
+- **[SPI-Grounded AI-Readiness Partner Deck](.cg-docs/plans/2026-08-18-spi-ai-readiness-partner-deck.md)** · `plan` · _completed_ · `2026-08-18`
+  > Create a polished, generic, ten-slide Quarto RevealJS presentation for senior NSO leaders, international and developm…
 
 ## 2026-08-11
 

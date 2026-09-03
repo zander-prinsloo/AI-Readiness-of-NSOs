@@ -1,6 +1,12 @@
 {
-  "edge_count": 4,
+  "edge_count": 6,
   "edges": [
+    {
+      "edge_type": "decided_from",
+      "source": ".cg-docs/plans/2026-08-18-spi-ai-readiness-partner-deck.md",
+      "target": ".cg-docs/brainstorms/2026-08-18-spi-ai-readiness-partner-deck.md",
+      "target_missing": false
+    },
     {
       "edge_type": "reviews",
       "source": ".cg-docs/reviews/2026-08-11-assessment-framework-v0.1.0-review.md",
@@ -23,6 +29,12 @@
       "edge_type": "references",
       "source": ".cg-docs/plans/2026-08-18-global-nso-ai-readiness-survey.md",
       "target": ".cg-docs/reviews/2026-08-18-global-nso-ai-readiness-survey.md",
+      "target_missing": false
+    },
+    {
+      "edge_type": "references",
+      "source": ".cg-docs/brainstorms/2026-08-18-spi-ai-readiness-partner-deck.md",
+      "target": ".cg-docs/plans/2026-08-18-spi-ai-readiness-partner-deck.md",
       "target_missing": false
     }
   ],
@@ -78,6 +90,50 @@
         "research",
         "question",
         "framework"
+      ]
+    },
+    {
+      "date": "2026-08-18",
+      "entity_type": "brainstorm",
+      "path": ".cg-docs/brainstorms/2026-08-18-spi-ai-readiness-partner-deck.md",
+      "slug": "2026-08-18-spi-ai-readiness-partner-deck",
+      "status": "approved",
+      "summary": "How can the v0.1.0 AI-Readiness Assessment for National Statistical Organizations be presented to senior partners so that AI is understood as a high-leverage driver of statistical performance, the SPI provides a credible conceptual anchor, and the in-depth country assessment is understood as a practical offer for responsible implementation?",
+      "tags": [],
+      "title": "SPI-Grounded AI-Readiness Partner Deck",
+      "top_keywords": [
+        "world bank",
+        "frame",
+        "/cr-plan",
+        "readiness partner deck",
+        "deck",
+        "ai-readiness",
+        "partner",
+        "spi-grounded",
+        "approved",
+        "ten-page"
+      ]
+    },
+    {
+      "date": "",
+      "entity_type": "brainstorm",
+      "path": ".cg-docs/brainstorms/2026-08-31-fcsc-uae-ai-enabled-official-statistics.md",
+      "slug": "2026-08-31-fcsc-uae-ai-enabled-official-statistics",
+      "status": "approved",
+      "summary": "How can the existing SPI-grounded AI-readiness presentation be adapted for the Federal Competitiveness and Statistics Centre (FCSC) of the UAE so that **AI-enabled Official Statistics** is clearly presented as the collaboration focus, with the AI-readiness assessment as the first step toward practical implementation?",
+      "tags": [],
+      "title": "FCSC UAE AI-Enabled Official Statistics Partner Deck",
+      "top_keywords": [
+        "official statistics",
+        "fcsc",
+        "deck",
+        ".pptx",
+        "enabled official statistics partner deck",
+        "statistics",
+        "uae",
+        "ai-enabled",
+        "official",
+        "partner"
       ]
     },
     {
@@ -140,6 +196,34 @@
         "survey",
         "testing",
         "scoring"
+      ]
+    },
+    {
+      "date": "2026-08-18",
+      "entity_type": "plan",
+      "path": ".cg-docs/plans/2026-08-18-spi-ai-readiness-partner-deck.md",
+      "slug": "2026-08-18-spi-ai-readiness-partner-deck",
+      "status": "completed",
+      "summary": "Create a polished, generic, ten-slide Quarto RevealJS presentation for senior NSO leaders, international and development partners, and World Bank operational and technical units. The deck will explain AI as a driving force for statistical performance, use the SPI statistical-performance value chain as its conceptual anchor, and introduce the v0.1.0 AI-Readiness Assessment as a two-pillar, twelve-dimension diagnostic layer for responsible implementation.",
+      "tags": [
+        "research",
+        "presentation",
+        "revealjs",
+        "ai-readiness",
+        "spi"
+      ],
+      "title": "SPI-Grounded AI-Readiness Partner Deck",
+      "top_keywords": [
+        "phase",
+        "test scenarios",
+        "world bank",
+        "presentation/spi-ai-readiness-partner-deck.qmd",
+        "presentation/styles.scss",
+        "presentation/readme.md",
+        "ai-readiness",
+        "makefile",
+        "presentation/references.md",
+        "presentation/_quarto.yml"
       ]
     },
     {
@@ -239,9 +323,27 @@
       ]
     }
   ],
-  "entity_count": 8,
-  "generated": "2026-08-18",
+  "entity_count": 11,
+  "generated": "2026-09-03",
   "schema_version": "0.2.0",
-  "topic_count": 0,
-  "topics": []
+  "topic_count": 1,
+  "topics": [
+    {
+      "entity_count": 5,
+      "entity_paths": [
+        ".cg-docs/brainstorms/2026-08-18-global-nso-ai-readiness-survey.md",
+        ".cg-docs/brainstorms/2026-08-18-spi-ai-readiness-partner-deck.md",
+        ".cg-docs/brainstorms/2026-08-31-fcsc-uae-ai-enabled-official-statistics.md",
+        ".cg-docs/plans/2026-08-18-global-nso-ai-readiness-survey.md",
+        ".cg-docs/plans/2026-08-18-spi-ai-readiness-partner-deck.md"
+      ],
+      "keywords": [
+        "phase",
+        "test scenarios",
+        "ai-readiness"
+      ],
+      "label": "Phase / Test Scenarios / Ai-Readiness",
+      "slug": "phase-test-scenarios-ai-readiness"
+    }
+  ]
 }
